@@ -3,7 +3,7 @@ cask "opsllama" do
   name "opsllama"
   desc "SRE diagnostic agent for Kubernetes and cloud infrastructure, running on local models"
   homepage "https://github.com/opsllama/opsllama"
-  version "1.0.2"
+  version "1.0.3"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "opsllama" do
   on_macos do
     on_intel do
       url "https://github.com/opsllama/opsllama/releases/download/v#{version}/opsllama_#{version}_darwin_amd64.tar.gz"
-      sha256 "41f0610a5afdea921552909b1dea3f862dc2b07048347bace15ac2d6fc10d22c"
+      sha256 "163761536b70d5fa72638bc06fc626ef74433a0b452e45e0ca670da1042d74cf"
     end
     on_arm do
       url "https://github.com/opsllama/opsllama/releases/download/v#{version}/opsllama_#{version}_darwin_arm64.tar.gz"
-      sha256 "d7eb3d4cfd9cdf5e8f527df8503c99eaccfa04362350b852554e6778ee5229b9"
+      sha256 "f436e3a3d86f4b4c624870c9d39aaee8ccc55161f024a513687edfc64174e5d2"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/opsllama/opsllama/releases/download/v#{version}/opsllama_#{version}_linux_amd64.tar.gz"
-      sha256 "1b871b5f7e0f0ef89ed39472074052d1cd1c8c22e29ebe7b806f23aa21d42247"
+      sha256 "463de26f4750768f50070ecc7c4809a694bd5051a5936d497d4de3b39e2071be"
     end
     on_arm do
       url "https://github.com/opsllama/opsllama/releases/download/v#{version}/opsllama_#{version}_linux_arm64.tar.gz"
-      sha256 "359425cc0d504a9081702046984583543408c2c24ce1bda92daf401cb3871558"
+      sha256 "939c2c9c8401dd3b8859a36826575e57e887945e4e363195201547b7dbc815cb"
     end
   end
 
